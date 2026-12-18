@@ -19,7 +19,7 @@ Antes do mestrado, trabalhei com modelagem atmosférica aplicada a energia eóli
 | Repositório | Descrição |
 |---|---|
 | [wrf-ferramentas](https://github.com/diasvinicius99/wrf-ferramentas) | ambiente de execução e download do GFS/FNL para o WRF-ARW |
-| [overleaf-drive-sync-template](https://github.com/diasvinicius99/overleaf-drive-sync-template) | sincronização entre Google Drive, resultados científicos e Overleaf |
+| [overleaf-drive-sync](https://github.com/diasvinicius99/overleaf-drive-sync) | sincronização entre Google Drive, resultados científicos e Overleaf |
 | [utilitarios-academicos](https://github.com/diasvinicius99/utilitarios-academicos) | ferramentas de linha de comando para documentos, figuras e referências |
 
 ### Materiais didáticos (Zenodo)
@@ -49,7 +49,7 @@ Before my master's, I worked with atmospheric modelling for wind and solar energ
 | Repository | Description |
 |---|---|
 | [wrf-ferramentas](https://github.com/diasvinicius99/wrf-ferramentas) | runtime environment and GFS/FNL download for WRF-ARW |
-| [overleaf-drive-sync-template](https://github.com/diasvinicius99/overleaf-drive-sync-template) | sync between Google Drive, scientific outputs and Overleaf |
+| [overleaf-drive-sync](https://github.com/diasvinicius99/overleaf-drive-sync) | sync between Google Drive, scientific outputs and Overleaf |
 | [utilitarios-academicos](https://github.com/diasvinicius99/utilitarios-academicos) | command-line tools for documents, figures and references |
 
 ### Teaching material (Zenodo, in Portuguese)
