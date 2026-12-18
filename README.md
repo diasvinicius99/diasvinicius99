@@ -18,9 +18,9 @@ Antes do mestrado, trabalhei com modelagem atmosférica aplicada a energia eóli
 
 | Repositório | Descrição |
 |---|---|
-| [wrf-ferramentas](https://github.com/Diass99/wrf-ferramentas) | ambiente de execução e download do GFS/FNL para o WRF-ARW |
-| [overleaf-drive-sync-template](https://github.com/Diass99/overleaf-drive-sync-template) | sincronização entre Google Drive, resultados científicos e Overleaf |
-| [utilitarios-academicos](https://github.com/Diass99/utilitarios-academicos) | ferramentas de linha de comando para documentos, figuras e referências |
+| [wrf-ferramentas](https://github.com/diasvinicius99/wrf-ferramentas) | ambiente de execução e download do GFS/FNL para o WRF-ARW |
+| [overleaf-drive-sync-template](https://github.com/diasvinicius99/overleaf-drive-sync-template) | sincronização entre Google Drive, resultados científicos e Overleaf |
+| [utilitarios-academicos](https://github.com/diasvinicius99/utilitarios-academicos) | ferramentas de linha de comando para documentos, figuras e referências |
 
 ### Materiais didáticos (Zenodo)
 
@@ -30,7 +30,7 @@ Antes do mestrado, trabalhei com modelagem atmosférica aplicada a energia eóli
 
 ### Contato
 
-[LinkedIn](https://www.linkedin.com/in/vin%C3%ADcius-jos%C3%A9-dias-b084b7218)
+[ORCID](https://orcid.org/0009-0006-1897-9028) | [LinkedIn](https://www.linkedin.com/in/vin%C3%ADcius-jos%C3%A9-dias-b084b7218)
 
 ## English
 
@@ -48,9 +48,9 @@ Before my master's, I worked with atmospheric modelling for wind and solar energ
 
 | Repository | Description |
 |---|---|
-| [wrf-ferramentas](https://github.com/Diass99/wrf-ferramentas) | runtime environment and GFS/FNL download for WRF-ARW |
-| [overleaf-drive-sync-template](https://github.com/Diass99/overleaf-drive-sync-template) | sync between Google Drive, scientific outputs and Overleaf |
-| [utilitarios-academicos](https://github.com/Diass99/utilitarios-academicos) | command-line tools for documents, figures and references |
+| [wrf-ferramentas](https://github.com/diasvinicius99/wrf-ferramentas) | runtime environment and GFS/FNL download for WRF-ARW |
+| [overleaf-drive-sync-template](https://github.com/diasvinicius99/overleaf-drive-sync-template) | sync between Google Drive, scientific outputs and Overleaf |
+| [utilitarios-academicos](https://github.com/diasvinicius99/utilitarios-academicos) | command-line tools for documents, figures and references |
 
 ### Teaching material (Zenodo, in Portuguese)
 
@@ -60,4 +60,4 @@ Before my master's, I worked with atmospheric modelling for wind and solar energ
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/vin%C3%ADcius-jos%C3%A9-dias-b084b7218)
+[ORCID](https://orcid.org/0009-0006-1897-9028) | [LinkedIn](https://www.linkedin.com/in/vin%C3%ADcius-jos%C3%A9-dias-b084b7218)
