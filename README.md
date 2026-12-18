@@ -12,13 +12,14 @@ Antes do mestrado, trabalhei com modelagem atmosférica aplicada a energia eóli
 
 - **Modelagem:** WRF-ARW, WPS, COAWST (WRF e ROMS), MPAS
 - **Dados:** Python (xarray, NumPy, pandas, Matplotlib), NetCDF, GRIB, ERA5, GFS, OISST, MERGE
-- **Computação:** Linux, Bash, Git, execução em HPC, Fortran, LaTeX
+- **Computação:** Linux, Bash, Git, execução em HPC, Fortran moderno (fpm, OpenMP), LaTeX
 
 ### Repositórios
 
 | Repositório | Descrição |
 |---|---|
 | [validacao-precipitacao-wrf](https://github.com/diasvinicius99/validacao-precipitacao-wrf) | validação da precipitação do WRF-ARW contra o MERGE, com métricas e painel de mapas |
+| [termo-fortran](https://github.com/diasvinicius99/termo-fortran) | termodinâmica atmosférica em Fortran moderno, do ponto de orvalho ao CAPE em grade do WRF com OpenMP, validada contra o MetPy |
 | [wrf-ferramentas](https://github.com/diasvinicius99/wrf-ferramentas) | ambiente de execução e download do GFS/FNL para o WRF-ARW |
 | [overleaf-drive-sync](https://github.com/diasvinicius99/overleaf-drive-sync) | sincronização entre Google Drive, resultados científicos e Overleaf |
 | [utilitarios-academicos](https://github.com/diasvinicius99/utilitarios-academicos) | ferramentas de linha de comando para documentos, figuras e referências |
@@ -43,13 +44,14 @@ Before my master's, I worked with atmospheric modelling for wind and solar energ
 
 - **Modelling:** WRF-ARW, WPS, COAWST (WRF and ROMS), MPAS
 - **Data:** Python (xarray, NumPy, pandas, Matplotlib), NetCDF, GRIB, ERA5, GFS, OISST, MERGE
-- **Computing:** Linux, Bash, Git, HPC runs, Fortran, LaTeX
+- **Computing:** Linux, Bash, Git, HPC runs, modern Fortran (fpm, OpenMP), LaTeX
 
 ### Repositories
 
 | Repository | Description |
 |---|---|
 | [validacao-precipitacao-wrf](https://github.com/diasvinicius99/validacao-precipitacao-wrf) | validation of WRF-ARW precipitation against MERGE, with metrics and map panels |
+| [termo-fortran](https://github.com/diasvinicius99/termo-fortran) | atmospheric thermodynamics in modern Fortran, from dewpoint to gridded CAPE on WRF output with OpenMP, validated against MetPy |
 | [wrf-ferramentas](https://github.com/diasvinicius99/wrf-ferramentas) | runtime environment and GFS/FNL download for WRF-ARW |
 | [overleaf-drive-sync](https://github.com/diasvinicius99/overleaf-drive-sync) | sync between Google Drive, scientific outputs and Overleaf |
 | [utilitarios-academicos](https://github.com/diasvinicius99/utilitarios-academicos) | command-line tools for documents, figures and references |
