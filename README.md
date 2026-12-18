@@ -1,0 +1,63 @@
+# Vinícius José Dias
+
+[Português](#português) | [English](#english)
+
+## Português
+
+Meteorologista (UFSC) e mestrando em Oceanografia no PPGOceano/UFSC, no Laboratório de Extremos Climáticos. Pesquiso a influência de ondas de calor marinhas sobre extremos de precipitação no litoral de Santa Catarina, com simulações no WRF-ARW e no sistema acoplado COAWST (WRF e ROMS).
+
+Antes do mestrado, trabalhei com modelagem atmosférica aplicada a energia eólica e solar e fiz iniciação científica no CPTEC/INPE com o MPAS em alta resolução.
+
+### Ferramentas
+
+- **Modelagem:** WRF-ARW, WPS, COAWST (WRF e ROMS), MPAS
+- **Dados:** Python (xarray, NumPy, pandas, Matplotlib), NetCDF, GRIB, ERA5, GFS, OISST, MERGE
+- **Computação:** Linux, Bash, Git, execução em HPC, Fortran, LaTeX
+
+### Repositórios
+
+| Repositório | Descrição |
+|---|---|
+| [wrf-ferramentas](https://github.com/Diass99/wrf-ferramentas) | ambiente de execução e download do GFS/FNL para o WRF-ARW |
+| [overleaf-drive-sync-template](https://github.com/Diass99/overleaf-drive-sync-template) | sincronização entre Google Drive, resultados científicos e Overleaf |
+| [utilitarios-academicos](https://github.com/Diass99/utilitarios-academicos) | ferramentas de linha de comando para documentos, figuras e referências |
+
+### Materiais didáticos (Zenodo)
+
+- *Termodinâmica Atmosférica: uma revisão para Meteorologia*. [doi:10.5281/zenodo.22133025](https://doi.org/10.5281/zenodo.22133025)
+- *Energética Atmosférica: dinâmica quase-geostrófica, ondas e instabilidade baroclínica*. [doi:10.5281/zenodo.21323750](https://doi.org/10.5281/zenodo.21323750)
+- *Oceano e Clima no Atlântico Sul: circulação, forçantes climáticas e biogeoquímica*. [doi:10.5281/zenodo.22133865](https://doi.org/10.5281/zenodo.22133865)
+
+### Contato
+
+[LinkedIn](https://www.linkedin.com/in/vin%C3%ADcius-jos%C3%A9-dias-b084b7218)
+
+## English
+
+Meteorologist (UFSC) and master's student in Oceanography at PPGOceano/UFSC, in the Climate Extremes Laboratory. I study how marine heatwaves influence extreme precipitation on the coast of Santa Catarina, Brazil, using WRF-ARW and the coupled COAWST system (WRF and ROMS).
+
+Before my master's, I worked with atmospheric modelling for wind and solar energy and did undergraduate research at CPTEC/INPE with high-resolution MPAS simulations.
+
+### Tools
+
+- **Modelling:** WRF-ARW, WPS, COAWST (WRF and ROMS), MPAS
+- **Data:** Python (xarray, NumPy, pandas, Matplotlib), NetCDF, GRIB, ERA5, GFS, OISST, MERGE
+- **Computing:** Linux, Bash, Git, HPC runs, Fortran, LaTeX
+
+### Repositories
+
+| Repository | Description |
+|---|---|
+| [wrf-ferramentas](https://github.com/Diass99/wrf-ferramentas) | runtime environment and GFS/FNL download for WRF-ARW |
+| [overleaf-drive-sync-template](https://github.com/Diass99/overleaf-drive-sync-template) | sync between Google Drive, scientific outputs and Overleaf |
+| [utilitarios-academicos](https://github.com/Diass99/utilitarios-academicos) | command-line tools for documents, figures and references |
+
+### Teaching material (Zenodo, in Portuguese)
+
+- *Atmospheric Thermodynamics: a review for Meteorology*. [doi:10.5281/zenodo.22133025](https://doi.org/10.5281/zenodo.22133025)
+- *Atmospheric Energetics: quasi-geostrophic dynamics, waves and baroclinic instability*. [doi:10.5281/zenodo.21323750](https://doi.org/10.5281/zenodo.21323750)
+- *Ocean and Climate in the South Atlantic: circulation, climate forcings and biogeochemistry*. [doi:10.5281/zenodo.22133865](https://doi.org/10.5281/zenodo.22133865)
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/vin%C3%ADcius-jos%C3%A9-dias-b084b7218)
